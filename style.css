@@ -26,7 +26,7 @@ h2{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.6;lette
 p{color:var(--ink-2);max-width:720px;margin-bottom:24px}
 .hero{position:relative;padding:40px 0 24px}
 .hero .vertical{position:absolute;right:0;top:40px;writing-mode:vertical-rl;font-family:var(--serif);font-size:14px;letter-spacing:.4em;color:var(--ink-3)}
-.hero .sub{font-family:var(--serif);font-size:18px;letter-spacing:.2em;color:var(--ink-2);margin-bottom:32px}
+.hero .sub{display:none;font-family:var(--serif);font-size:18px;letter-spacing:.2em;color:var(--ink-2);margin-bottom:32px}
 .hero h1{font-size:64px;line-height:1.45}
 .hero .lead{margin-left:auto;max-width:560px}
 .btn{display:inline-block;border:1px solid var(--line);padding:14px 32px;font-size:14px;letter-spacing:.08em;color:var(--ink);background:none;cursor:pointer}
@@ -89,6 +89,7 @@ footer nav a:hover{color:var(--accent)}
  h1{font-size:32px}
  .hero h1{font-size:38px}
  .hero .vertical{display:none}
+ .hero .sub{display:block}
  .hero .lead{margin-left:0}
  .row{gap:18px;padding:26px 4px;flex-wrap:wrap}
  .copy{margin-left:0;width:100%}
