@@ -1,99 +1,628 @@
-:root{--bg:#101010;--ink:#e8e6e1;--ink-2:#b6b2a9;--ink-3:#7d7a72;--line:#2b2a27;--accent:#b8a06a;
---serif:"Yu Mincho","YuMincho","Hiragino Mincho ProN","Hiragino Mincho Pro","MS PMincho",serif;
---sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","YuGothic","Meiryo",sans-serif;
---mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-::selection{background:var(--accent);color:#101010}
-.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
-header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:50}
-.header-in{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{font-family:var(--serif);font-size:24px;letter-spacing:.08em}
-.logo .v{color:var(--accent)}
-nav.main{display:flex;gap:40px;font-size:14px;letter-spacing:.06em}
-nav.main a{color:var(--ink-2);padding:4px 0;border-bottom:1px solid transparent}
-nav.main a:hover{color:var(--ink);border-bottom-color:var(--accent)}
-.burger{display:none;background:none;border:none;cursor:pointer;width:44px;height:44px;position:relative}
-.burger span{display:block;width:24px;height:1px;background:var(--ink);margin:7px auto}
-.mobile-menu{display:none}
-main{padding:88px 0 120px}
-.label{color:var(--accent);font-size:12px;letter-spacing:.35em;text-transform:uppercase;display:flex;align-items:center;gap:16px;margin-bottom:28px}
-.label::before{content:"";width:40px;height:1px;background:var(--accent)}
-h1{font-family:var(--serif);font-weight:500;font-size:44px;line-height:1.5;letter-spacing:.04em;margin-bottom:36px}
-h2{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.6;letter-spacing:.04em;margin:72px 0 24px}
-p{color:var(--ink-2);max-width:720px;margin-bottom:24px}
-.hero{position:relative;padding:40px 0 24px}
-.hero .vertical{position:absolute;right:0;top:40px;writing-mode:vertical-rl;font-family:var(--serif);font-size:14px;letter-spacing:.4em;color:var(--ink-3)}
-.hero .sub{display:none;font-family:var(--serif);font-size:18px;letter-spacing:.2em;color:var(--ink-2);margin-bottom:32px}
-.hero h1{font-size:64px;line-height:1.45}
-.hero .lead{margin-left:auto;max-width:560px}
-.btn{display:inline-block;border:1px solid var(--line);padding:14px 32px;font-size:14px;letter-spacing:.08em;color:var(--ink);background:none;cursor:pointer}
-.btn:hover{border-color:var(--accent);color:var(--accent)}
-.btn .en{color:var(--ink-3);font-size:11px;letter-spacing:.25em;text-transform:uppercase;margin-left:14px}
-.btn:hover .en{color:var(--accent)}
-.rows{border-top:1px solid var(--line);margin-top:64px}
-.row{display:flex;align-items:baseline;gap:32px;padding:32px 8px;border-bottom:1px solid var(--line)}
-a.row:hover{background:#151515}
-.row .num{font-family:var(--serif);color:var(--accent);font-size:15px;letter-spacing:.15em;min-width:36px}
-.row .ttl{font-family:var(--serif);font-size:24px;letter-spacing:.05em}
-.row .en{color:var(--ink-3);font-size:11px;letter-spacing:.3em;text-transform:uppercase}
-.row .arrow{margin-left:auto;color:var(--ink-3)}
-a.row:hover .arrow{color:var(--accent)}
-.status{font-size:12px;letter-spacing:.15em;color:var(--accent);border:1px solid var(--line);padding:2px 10px;margin-left:16px;vertical-align:middle}
-.product-row .body{flex:1}
-.product-row .cat{color:var(--ink-3);font-size:12px;letter-spacing:.25em;margin:6px 0 10px}
-.product-row p{margin-bottom:12px}
-.more{font-size:13px;letter-spacing:.1em;color:var(--ink-2)}
-a.row:hover .more{color:var(--accent)}
-.back{display:inline-block;font-size:13px;letter-spacing:.08em;color:var(--ink-2);margin-bottom:48px}
-.back:hover{color:var(--accent)}
-.meta-line{color:var(--ink-3);font-size:13px;letter-spacing:.2em;margin-bottom:16px}
-.cmd{font-family:var(--mono);font-size:13px;color:var(--ink-3);letter-spacing:.05em}
-figure{margin:48px 0}
-figure img,figure video{width:100%;display:block;border:1px solid var(--line)}
-figcaption{color:var(--ink-3);font-size:13px;margin-top:12px;letter-spacing:.05em}
-.btns{display:flex;flex-wrap:wrap;gap:16px;margin:48px 0}
-.legal{max-width:880px}
-.legal-meta{color:var(--ink-3);font-size:13px;margin-bottom:40px}
-.legal h2{font-size:24px;margin:56px 0 20px}
-.legal h3{font-size:17px;font-weight:600;letter-spacing:.04em;margin:40px 0 14px;color:var(--ink)}
-.legal p{max-width:none}
-.legal ol{margin:0 0 24px 1.6em;color:var(--ink-2)}
-.legal li{margin-bottom:10px}
-.legal a{color:var(--accent);word-break:break-all}
-.legal a:hover{text-decoration:underline}
-.appendix-links{border-top:1px solid var(--line);margin:40px 0}
-.appendix-links a{display:block;padding:20px 8px;border-bottom:1px solid var(--line);font-size:15px}
-.appendix-links a:hover{color:var(--accent)}
-.values .row{align-items:flex-start}
-.values .body p{margin-bottom:0}
-footer{border-top:1px solid var(--line);padding:56px 0 64px}
-.footer-in{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:baseline}
-footer .logo{font-size:20px}
-footer nav{display:flex;gap:32px;font-size:13px;color:var(--ink-2)}
-footer nav a:hover{color:var(--accent)}
-.copy{margin-left:auto;color:var(--ink-3);font-size:12px;letter-spacing:.08em}
-@media(max-width:768px){
- .wrap{padding:0 24px}
- nav.main{display:none}
- .burger{display:block}
- .mobile-menu{display:block;position:fixed;inset:0;background:var(--bg);z-index:100;padding:24px;transform:translateY(-100%);transition:transform .25s ease;visibility:hidden}
- .mobile-menu.open{transform:none;visibility:visible}
- .mobile-menu .close{background:none;border:none;color:var(--ink);font-size:28px;cursor:pointer;float:right;width:44px;height:44px}
- .mobile-menu nav{clear:both;padding-top:64px;display:flex;flex-direction:column}
- .mobile-menu nav a{font-family:var(--serif);font-size:26px;padding:22px 4px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
- .mobile-menu nav a .en{font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-3)}
- main{padding:56px 0 88px}
- h1{font-size:32px}
- .hero h1{font-size:38px}
- .hero .vertical{display:none}
- .hero .sub{display:block}
- .hero .lead{margin-left:0}
- .row{gap:18px;padding:26px 4px;flex-wrap:wrap}
- .copy{margin-left:0;width:100%}
-}
-@media(min-width:761px) and (max-width:1200px){
- .hero{padding-right:64px}
-}
+:root{
+    --bg:#101010;
+    --bg-2:#141311;
+    --ink:#e8e6e1;
+    --ink-2:#b6b2a9;
+    --ink-3:#7d7a72;
+    --line:#2b2a27;
+    --line-2:#3a3833;
+    --accent:#b8a06a;
+    --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",YuGothic,Meiryo,sans-serif;
+    --serif:"Yu Mincho",YuMincho,"Hiragino Mincho ProN","Hiragino Mincho Pro","MS PMincho",serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.9;
+    letter-spacing:.03em;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  ::selection{background:var(--accent);color:#141310}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+  a{color:inherit;text-decoration:none}
+  p{margin:0}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(16,16,16,.96);
+    border-bottom:1px solid var(--line);
+  }
+  .header-in{
+    max-width:1240px;margin:0 auto;
+    padding:0 clamp(20px,5vw,56px);
+    min-height:72px;
+    display:flex;align-items:center;justify-content:space-between;gap:24px;
+  }
+  .logo{
+    font-family:var(--serif);
+    font-size:23px;font-weight:600;letter-spacing:.14em;
+    white-space:nowrap;line-height:1;
+    padding:12px 0;
+  }
+  .logo span{color:var(--accent)}
+  nav{display:flex;align-items:center;gap:clamp(18px,3.4vw,42px)}
+  nav a{
+    font-size:13.5px;letter-spacing:.08em;color:var(--ink-2);
+    min-height:44px;position:relative;white-space:nowrap;
+    transition:color .25s ease;
+  }
+  nav a::after{
+    content:"";position:absolute;left:0;right:100%;bottom:8px;height:1px;
+    background:var(--accent);transition:right .3s ease;
+  }
+  nav a:hover{color:var(--ink)}
+  nav a:hover::after{right:0}
+  nav a[aria-current="page"]{color:var(--ink)}
+  nav a[aria-current="page"]::after{right:0}
+
+  main{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+
+  .label{
+    font-size:11px;letter-spacing:.42em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;line-height:1.6;
+  }
+  .label::before{
+    content:"";display:inline-block;width:34px;height:1px;
+    background:var(--accent);vertical-align:middle;margin-right:16px;
+  }
+
+  /* ---------- hero (top / about 共通) ---------- */
+  .hero{position:relative;padding:clamp(72px,11vw,148px) 0 clamp(64px,9vw,118px)}
+  /* コピーは右の縦書き（.vertical）と上の横書き（.subcopy）で同じ文のため、
+     どちらか一方だけを表示する。PC・中間幅では縦書き、スマホ幅では横書き。 */
+  .hero .subcopy{
+    display:none;
+    font-family:var(--serif);
+    font-size:clamp(15px,1.8vw,18px);
+    letter-spacing:.32em;color:var(--ink-2);
+    margin-bottom:clamp(30px,4.5vw,52px);
+  }
+  .hero h1{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(42px,7.4vw,92px);
+    line-height:1.42;letter-spacing:.06em;
+    margin:0;
+  }
+  .hero h1 .indent{display:inline-block;margin-left:clamp(28px,7vw,118px)}
+  .hero-body{
+    margin-top:clamp(44px,6vw,76px);
+    margin-left:auto;width:min(560px,100%);
+    padding-right:clamp(0px,4vw,64px);
+  }
+  .hero-body p{color:var(--ink-2);font-size:15.5px}
+  .hero .vertical{
+    position:absolute;right:2px;top:clamp(76px,11vw,150px);
+    writing-mode:vertical-rl;
+    font-family:var(--serif);font-size:13px;letter-spacing:.5em;
+    color:var(--ink-3);
+  }
+  /* 中間幅（タブレット・狭いウィンドウ）では本文右端と縦書きコピーが
+     近づきすぎて重なって見えるため、トップと「CreVisionについて」の
+     ヒーロー本文に右余白を確保する。
+     スマホ幅（〜760px、縦書き非表示）とPC幅（1201px〜）は現状のまま */
+  @media (min-width:761px) and (max-width:1200px){
+    #page-top .hero-body,
+    #page-about .hero-body{padding-right:64px}
+  }
+  .btn{
+    display:inline-flex;align-items:baseline;gap:18px;
+    margin-top:40px;padding:16px 30px 15px;
+    border:1px solid var(--line-2);
+    font-size:14px;letter-spacing:.14em;color:var(--ink);
+    transition:border-color .25s ease,background .25s ease;
+    min-height:52px;
+  }
+  .btn small{
+    font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--accent);
+  }
+  .btn:hover{border-color:var(--accent);background:var(--bg-2)}
+
+  /* ---------- top: index ---------- */
+  .index{border-top:1px solid var(--line);margin-bottom:clamp(80px,10vw,140px)}
+  .index a{
+    width:100%;display:flex;align-items:baseline;gap:clamp(20px,4vw,54px);
+    padding:30px 6px 28px;border-bottom:1px solid var(--line);
+    text-align:left;transition:background .25s ease;
+  }
+  .index a:hover{background:var(--bg-2)}
+  .index .no{
+    font-family:var(--serif);font-size:14px;color:var(--accent);
+    letter-spacing:.18em;min-width:34px;
+  }
+  .index .ttl{
+    font-family:var(--serif);font-size:clamp(21px,3vw,30px);
+    letter-spacing:.1em;line-height:1.5;
+  }
+  .index .en{
+    margin-left:auto;font-size:10.5px;letter-spacing:.38em;
+    text-transform:uppercase;color:var(--ink-3);white-space:nowrap;
+  }
+  .index .arrow{color:var(--ink-3);font-size:17px;transition:transform .25s ease,color .25s ease}
+  .index a:hover .arrow{transform:translateX(5px);color:var(--accent)}
+
+  /* ---------- about sections ---------- */
+  section.block{
+    border-top:1px solid var(--line);
+    padding:clamp(64px,8.5vw,112px) 0;
+  }
+  .block-head{display:grid;grid-template-columns:220px 1fr;gap:24px 48px}
+  .block h2{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(30px,4.4vw,50px);
+    line-height:1.55;letter-spacing:.07em;margin:0;
+  }
+  .block .lead{color:var(--ink-2);font-size:15.5px;max-width:600px;margin-top:26px}
+
+  .values{margin-top:clamp(48px,6vw,72px);border-top:1px solid var(--line)}
+  .value{
+    display:grid;grid-template-columns:110px minmax(180px,300px) 1fr;
+    gap:16px 40px;align-items:baseline;
+    padding:36px 6px 34px;border-bottom:1px solid var(--line);
+  }
+  .value .no{font-family:var(--serif);font-size:15px;color:var(--accent);letter-spacing:.2em}
+  .value h3{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(22px,2.8vw,29px);letter-spacing:.14em;margin:0;line-height:1.6;
+  }
+  .value p{color:var(--ink-2);font-size:15px;max-width:560px}
+
+  .quote{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(27px,4.2vw,46px);
+    line-height:1.85;letter-spacing:.07em;margin:0;
+    max-width:920px;
+  }
+  .quote .indent{display:inline-block;margin-left:clamp(24px,6vw,96px)}
+  .philosophy-body{
+    margin-top:clamp(48px,6vw,72px);
+    margin-left:auto;width:min(600px,100%);
+    padding-right:clamp(0px,4vw,64px);
+    display:grid;gap:28px;
+  }
+  .philosophy-body p{color:var(--ink-2);font-size:15.5px}
+
+  /* ---------- 製品一覧 ---------- */
+  .product-page{padding:clamp(72px,10vw,128px) 0 clamp(88px,11vw,144px)}
+  .product-page h1{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(36px,5.6vw,64px);letter-spacing:.1em;
+    line-height:1.5;margin:26px 0 0;
+  }
+  .products{margin-top:clamp(52px,7vw,84px);border-top:1px solid var(--line)}
+  .product{
+    display:grid;grid-template-columns:110px 1fr;gap:16px 40px;align-items:baseline;
+    padding:44px 6px 42px;border-bottom:1px solid var(--line);
+  }
+  .product .no{font-family:var(--serif);font-size:15px;color:var(--accent);letter-spacing:.2em}
+  .product-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 28px}
+  .product h2{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(27px,3.6vw,40px);letter-spacing:.08em;line-height:1.5;margin:0;
+  }
+  .product .status{
+    font-size:11px;letter-spacing:.34em;color:var(--accent);font-weight:600;white-space:nowrap;
+  }
+  .product .kind{margin-top:10px;font-size:13px;letter-spacing:.14em;color:var(--ink-3)}
+  .product .desc{margin-top:22px;color:var(--ink-2);font-size:15.5px;max-width:680px}
+  a.product{width:100%;text-align:left;cursor:pointer;transition:background .25s ease}
+  a.product:hover{background:var(--bg-2)}
+  .product .pname{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(27px,3.6vw,40px);letter-spacing:.08em;line-height:1.5;
+    transition:color .25s ease;
+  }
+  a.product:hover .pname{color:var(--accent)}
+  .product .kind,.product .desc{display:block}
+  .product .more{
+    margin-top:26px;font-size:13px;letter-spacing:.14em;color:var(--ink-3);
+    display:inline-flex;align-items:baseline;gap:12px;transition:color .25s ease;
+  }
+  .product .more .arrow{transition:transform .25s ease}
+  a.product:hover .more{color:var(--accent)}
+  a.product:hover .more .arrow{transform:translateX(5px)}
+
+  /* ---------- 製品紹介ページ ---------- */
+  .detail{padding:clamp(56px,8vw,96px) 0 clamp(88px,11vw,144px)}
+  .back{
+    font-size:13px;letter-spacing:.12em;color:var(--ink-3);
+    min-height:44px;display:inline-flex;align-items:center;gap:10px;
+    transition:color .25s ease;
+  }
+  .back:hover{color:var(--accent)}
+  .detail .label{margin-top:clamp(36px,5vw,56px);letter-spacing:.3em}
+  .detail h1{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(38px,6vw,68px);letter-spacing:.08em;
+    line-height:1.5;margin:24px 0 0;
+  }
+  .detail .lead{
+    margin-top:clamp(30px,4vw,44px);color:var(--ink-2);font-size:16px;
+    max-width:680px;
+  }
+  .detail figure{margin:clamp(44px,6vw,68px) 0 0}
+  .detail figure img,.detail figure video{
+    display:block;width:100%;height:auto;background:#000;
+  }
+  .detail figcaption{
+    margin-top:14px;font-size:12.5px;letter-spacing:.08em;color:var(--ink-3);
+  }
+  .detail .shots{
+    display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3.5vw,44px);
+  }
+  .detail .shots figure{margin-top:0}
+  .detail h2.sec{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(24px,3.4vw,34px);letter-spacing:.1em;line-height:1.6;
+    margin:clamp(64px,8vw,96px) 0 0;
+  }
+  .features{margin-top:clamp(36px,5vw,52px);border-top:1px solid var(--line)}
+  .feature{
+    display:grid;grid-template-columns:110px minmax(180px,300px) 1fr;
+    gap:16px 40px;align-items:baseline;
+    padding:34px 6px 32px;border-bottom:1px solid var(--line);
+  }
+  .feature .no{font-family:var(--serif);font-size:15px;color:var(--accent);letter-spacing:.2em}
+  .feature h3{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(20px,2.6vw,26px);letter-spacing:.12em;margin:0;line-height:1.6;
+  }
+  .feature p{color:var(--ink-2);font-size:15px;max-width:560px}
+  .feature code{
+    display:block;margin-top:12px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:13px;letter-spacing:.04em;color:var(--accent);
+  }
+  .detail .note{
+    margin-top:clamp(44px,6vw,64px);color:var(--ink-2);font-size:15.5px;max-width:680px;
+  }
+  .detail .status-line{
+    margin-top:clamp(44px,6vw,64px);padding-top:28px;border-top:1px solid var(--line);
+    color:var(--ink-2);font-size:15.5px;
+  }
+  .detail .status-line strong{color:var(--accent);font-weight:600;letter-spacing:.14em;margin-right:18px;font-size:13px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:18px;margin-top:clamp(52px,7vw,76px)}
+  .cta-row .btn{margin-top:0}
+  .detail .back-bottom{margin-top:clamp(64px,8vw,96px);padding-top:8px;border-top:1px solid var(--line)}
+
+  /* ---------- 準備中ページ ---------- */
+  .stub{padding:clamp(84px,12vw,160px) 0 clamp(110px,14vw,190px)}
+  .stub h1{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(36px,5.6vw,64px);letter-spacing:.1em;
+    line-height:1.5;margin:26px 0 0;
+  }
+  .stub p{margin-top:38px;color:var(--ink-2);font-size:15.5px}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);margin-top:8px}
+  .footer-in{
+    max-width:1240px;margin:0 auto;
+    padding:40px clamp(20px,5vw,56px) 52px;
+    display:flex;flex-wrap:wrap;gap:14px 48px;align-items:baseline;justify-content:space-between;
+  }
+  .footer-logo{font-family:var(--serif);font-size:18px;letter-spacing:.14em}
+  .footer-logo span{color:var(--accent)}
+  footer small{color:var(--ink-3);font-size:12px;letter-spacing:.1em}
+
+
+  /* ---------- ハンバーガーメニュー ---------- */
+  .menu-btn{
+    display:none;width:48px;height:48px;margin-right:-12px;
+    align-items:center;justify-content:center;flex-direction:column;gap:6px;
+  }
+  .menu-btn span{display:block;width:24px;height:1px;background:var(--ink)}
+  .mobile-menu{display:none;border-top:1px solid var(--line);background:rgba(16,16,16,.98)}
+  .mobile-menu-in{max-width:1240px;margin:0 auto;padding:4px clamp(20px,5vw,56px) 30px}
+  .mobile-menu .close-row{display:flex;justify-content:flex-end}
+  .menu-close{width:48px;height:48px;margin-right:-12px;font-size:25px;line-height:1;color:var(--ink-2)}
+  .menu-close:hover{color:var(--accent)}
+  .mobile-nav a{
+    width:100%;display:flex;align-items:baseline;justify-content:space-between;gap:20px;
+    padding:19px 2px 17px;border-bottom:1px solid var(--line);text-align:left;
+    font-family:var(--serif);font-size:20px;letter-spacing:.1em;color:var(--ink);
+  }
+  .mobile-nav a small{
+    font-family:var(--sans);font-size:10px;letter-spacing:.34em;
+    text-transform:uppercase;color:var(--ink-3);white-space:nowrap;
+  }
+  .mobile-nav a:active{color:var(--accent)}
+  @media (min-width:761px){.mobile-menu{display:none!important}}
+
+  /* ---------- 規約ページ ---------- */
+  .legal{padding:clamp(64px,9vw,112px) 0 clamp(88px,11vw,144px);max-width:880px}
+  .legal h1{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(32px,5vw,54px);letter-spacing:.07em;line-height:1.55;
+    margin:26px 0 0;
+  }
+  .legal .legal-label{margin-top:clamp(36px,5vw,52px);letter-spacing:.14em;text-transform:none;font-size:12.5px}
+  .legal-meta{
+    margin-top:30px;display:flex;flex-wrap:wrap;gap:6px 34px;
+    color:var(--ink-3);font-size:13px;letter-spacing:.06em;
+  }
+  .legal-body{margin-top:clamp(40px,5.5vw,58px);color:var(--ink-2);font-size:15.5px;line-height:2.05}
+  .legal-body p{margin:0 0 22px}
+  .legal-body ol{margin:0 0 26px;padding-left:1.7em}
+  .legal-body li{margin-bottom:10px;padding-left:.15em}
+  .legal-body a{color:var(--accent);text-decoration:underline;text-underline-offset:4px;word-break:break-all}
+  .legal-body h2.legal-sec{
+    font-family:var(--serif);font-weight:500;color:var(--ink);
+    font-size:clamp(23px,3.2vw,30px);letter-spacing:.12em;line-height:1.6;
+    margin:clamp(56px,7vw,80px) 0 6px;padding-top:clamp(40px,5vw,56px);
+    border-top:1px solid var(--line);
+  }
+  .legal-body h3.legal-article{
+    font-family:var(--serif);font-weight:500;color:var(--ink);
+    font-size:clamp(18px,2.4vw,21px);letter-spacing:.07em;line-height:1.7;
+    margin:42px 0 14px;
+  }
+  .appendix-links{margin:46px 0 4px;border-top:1px solid var(--line)}
+  .appendix-links a{
+    width:100%;display:flex;align-items:baseline;justify-content:space-between;gap:20px;
+    padding:21px 6px 19px;border-bottom:1px solid var(--line);text-align:left;
+    font-family:var(--serif);font-size:clamp(16.5px,2.2vw,19px);letter-spacing:.08em;color:var(--ink);
+    transition:background .25s ease,color .25s ease;
+  }
+  .appendix-links a:hover{background:var(--bg-2);color:var(--accent)}
+  .appendix-links .arrow{color:var(--ink-3);font-family:var(--sans);font-size:16px;transition:transform .25s ease,color .25s ease}
+  .appendix-links a:hover .arrow{transform:translateX(5px);color:var(--accent)}
+  .legal .back{text-align:left;align-items:flex-start;line-height:1.7}
+  .legal .back-bottom{margin-top:clamp(64px,8vw,96px);padding-top:8px;border-top:1px solid var(--line)}
+  .product-legal{margin-top:clamp(56px,7vw,80px)}
+  .product-legal .appendix-links{margin-top:0}
+  .footer-links{display:flex;flex-wrap:wrap;gap:4px 30px}
+  .footer-links a{
+    font-size:13px;letter-spacing:.1em;color:var(--ink-2);min-height:44px;
+    transition:color .25s ease;
+  }
+  .footer-links a:hover{color:var(--accent)}
+
+  /* ---------- mobile ---------- */
+  @media (max-width:760px){
+    .header-in{min-height:64px}
+    .logo{font-size:20px;padding:6px 0}
+    header nav{display:none}
+    .menu-btn{display:inline-flex}
+    .mobile-menu.open{display:block}
+    .legal .legal-label{letter-spacing:.06em}
+    .legal-meta{flex-direction:column;gap:2px}
+    .footer-links{gap:0 26px}
+    .hero{padding-top:60px}
+    .hero .vertical{display:none}
+    .hero .subcopy{display:block;letter-spacing:.22em}
+    .hero-body{padding-right:0}
+    .index .en{display:none}
+    .index .arrow{margin-left:auto}
+    .index a{padding:24px 2px 22px}
+    .block-head{grid-template-columns:1fr;gap:20px}
+    .value{grid-template-columns:52px 1fr;gap:8px 18px;padding:30px 2px 28px}
+    .value p{grid-column:2}
+    .philosophy-body{padding-right:0}
+    .product{grid-template-columns:52px 1fr;gap:8px 18px;padding:34px 2px 32px}
+    .product-title{gap:6px 18px}
+    .feature{grid-template-columns:52px 1fr;gap:8px 18px;padding:28px 2px 26px}
+    .feature .feature-body{grid-column:2}
+    .detail .shots{grid-template-columns:1fr;gap:36px}
+    .detail .label{letter-spacing:.16em;font-size:10.5px}
+    .detail .label::before{width:22px;margin-right:12px}
+    .cta-row{flex-direction:column;align-items:stretch}
+    .cta-row .btn{justify-content:space-between}
+  }
+
+  /* ============================================================
+     2026-12-24 作り直し（B: ゲームスタジオっぽい濃い方向）
+     黒に近い地に製品の画を大きく置き、スクロールで進む構成。
+     明朝の見出しと真鍮色の差し色は従来どおり。動きは控えめに。
+     ============================================================ */
+  :root{
+    --bg:#0c0d0c;
+    --bg-2:#151614;
+    --ink:#ece9e2;
+    --ink-2:#bdb8ad;
+    --ink-3:#8a867c;
+    --line:#262724;
+    --line-2:#3d3e39;
+  }
+  body{overflow-x:clip}
+  header{background:rgba(12,13,12,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .label{letter-spacing:.3em}
+  .bleed{width:100vw;margin-left:calc(50% - 50vw)}
+
+  /* スクロールで静かに現れる（JS有効時のみ。reduced-motionでは無効） */
+  html.js-reveal .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+  html.js-reveal .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html.js-reveal .reveal{opacity:1;transform:none;transition:none}
+  }
+
+  /* ---------- トップ: ヒーロー（全面の画） ---------- */
+  .top-hero{position:relative;overflow:hidden;display:flex;align-items:flex-end;
+    min-height:min(88svh,900px);background:#000}
+  .top-hero .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    object-position:center 42%;filter:brightness(.78) saturate(.94)}
+  .top-hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(to top,rgba(9,10,9,.94) 0%,rgba(9,10,9,.55) 34%,rgba(9,10,9,0) 62%),
+               linear-gradient(to right,rgba(9,10,9,.55) 0%,rgba(9,10,9,0) 55%)}
+  .top-hero-in{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;
+    padding:clamp(120px,18vh,190px) clamp(20px,5vw,56px) clamp(44px,6vw,72px)}
+  .top-hero .subcopy{display:none;font-family:var(--serif);font-size:15px;
+    letter-spacing:.3em;color:var(--ink-2);margin-bottom:26px}
+  .top-hero h1{font-family:var(--serif);font-weight:600;
+    font-size:clamp(44px,7.6vw,98px);line-height:1.38;letter-spacing:.05em;margin:0;
+    text-shadow:0 2px 30px rgba(0,0,0,.45)}
+  .top-hero h1 .indent{display:inline-block;margin-left:clamp(28px,7vw,118px)}
+  .top-hero .lead{margin-top:34px;max-width:620px;color:#d8d3c8;font-size:15.5px}
+  .top-hero .vertical{position:absolute;z-index:1;right:clamp(20px,4vw,52px);top:clamp(44px,7vh,84px);
+    writing-mode:vertical-rl;font-family:var(--serif);font-size:13px;letter-spacing:.5em;color:rgba(236,233,226,.75)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:42px}
+  .hero-actions .btn{margin-top:0;background:rgba(12,13,12,.55);border-color:rgba(236,233,226,.4)}
+  .hero-actions .btn:hover{border-color:var(--accent);background:rgba(12,13,12,.8)}
+  .hero-meta{margin-top:clamp(44px,6vw,68px);padding-top:22px;border-top:1px solid rgba(236,233,226,.22);
+    display:flex;flex-wrap:wrap;gap:10px 44px;font-size:13.5px;letter-spacing:.1em;color:var(--ink-2)}
+  .hero-meta a{display:inline-flex;align-items:baseline;gap:14px;min-height:32px;transition:color .25s ease}
+  .hero-meta a:hover{color:var(--ink)}
+  .hero-meta .st{font-size:11px;letter-spacing:.3em;color:var(--accent);font-weight:600}
+  .hero-meta .nm{font-family:var(--serif);font-size:17px;letter-spacing:.08em;color:var(--ink)}
+
+  /* ---------- トップ: 導入文 ---------- */
+  .top-intro{padding:clamp(88px,12vw,160px) 0 clamp(72px,10vw,128px)}
+  .top-intro .quote{margin-top:44px}
+  .top-intro-body{margin-top:clamp(44px,6vw,68px);margin-left:auto;width:min(600px,100%);
+    padding-right:clamp(0px,4vw,64px);display:grid;gap:26px}
+  .top-intro-body p{color:var(--ink-2);font-size:15.5px}
+
+  /* ---------- 製品スプレッド（トップ・製品一覧共通） ---------- */
+  .spread-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:14px 40px;
+    padding-top:clamp(72px,10vw,120px);border-top:1px solid var(--line)}
+  .spread-head h1,.spread-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,58px);
+    letter-spacing:.09em;line-height:1.45;margin:18px 0 0}
+  .spread-head .note{color:var(--ink-3);font-size:13.5px;letter-spacing:.08em}
+  .spread{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,76px);align-items:center;
+    padding:clamp(56px,8vw,104px) 0}
+  .spread + .spread{border-top:1px solid var(--line)}
+  .spread.rev{grid-template-columns:5fr 7fr}
+  .spread.rev .spread-media{order:2}
+  .spread-media{display:block;width:100%;text-align:left;overflow:hidden;background:#000}
+  .spread-media img,.spread-media video{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+  .spread-media.square img{aspect-ratio:4/3}
+  .spread-media .cap{display:block;padding:14px 2px 0;background:var(--bg);
+    font-size:12.5px;letter-spacing:.08em;color:var(--ink-3)}
+  a.spread-media img{transition:opacity .3s ease}
+  a.spread-media:hover img{opacity:.88}
+  .spread .no{font-family:var(--serif);font-size:15px;color:var(--accent);letter-spacing:.2em}
+  .spread .status{font-size:11px;letter-spacing:.32em;color:var(--accent);font-weight:600;margin-left:22px}
+  .spread h3{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.2vw,48px);
+    letter-spacing:.07em;line-height:1.5;margin:20px 0 0}
+  .spread .kind{margin-top:12px;font-size:13px;letter-spacing:.16em;color:var(--ink-3)}
+  .spread .desc{margin-top:24px;color:var(--ink-2);font-size:15.5px;max-width:520px}
+  .spread .btn{margin-top:36px}
+
+  /* ---------- トップ: 画の帯＋考え方 ---------- */
+  .band{position:relative;overflow:hidden;background:#000}
+  .band img{display:block;width:100%;height:clamp(320px,58vh,620px);object-fit:cover;object-position:center 55%;
+    filter:brightness(.82) saturate(.94)}
+  .band figcaption{position:absolute;left:0;right:0;bottom:0;
+    padding:56px clamp(20px,5vw,56px) 22px;color:rgba(236,233,226,.85);
+    font-size:12.5px;letter-spacing:.1em;
+    background:linear-gradient(to top,rgba(9,10,9,.85),rgba(9,10,9,0))}
+  .band figcaption .in{max-width:1240px;margin:0 auto}
+  figure.band{margin-top:0;margin-bottom:0}
+  .index{margin-bottom:0}
+  #top-products{scroll-margin-top:72px}
+  .top-values{padding:clamp(80px,11vw,140px) 0 clamp(72px,10vw,120px)}
+  .top-values .values{margin-top:clamp(40px,6vw,64px)}
+
+  /* ---------- トップ: 問い合わせの帯 ---------- */
+  .contact-band{border-top:1px solid var(--line);padding:clamp(72px,10vw,124px) 0 clamp(88px,12vw,144px)}
+  .contact-band h2{font-family:var(--serif);font-weight:600;font-size:clamp(32px,5vw,56px);
+    letter-spacing:.08em;line-height:1.5;margin:22px 0 0}
+  .contact-band p{margin-top:26px;color:var(--ink-2);font-size:15.5px;max-width:600px}
+
+  /* ---------- 製品一覧ページ ---------- */
+  .product-page{padding-top:clamp(72px,10vw,120px)}
+  .product-page .spread-head{border-top:0;padding-top:0}
+  .product-page .spread:first-of-type{padding-top:clamp(48px,7vw,84px)}
+
+  /* ---------- 製品紹介（トロッコ）: 全面ヒーロー ---------- */
+  .detail-hero{position:relative;overflow:hidden;background:#000;margin-top:clamp(36px,5vw,56px)}
+  .detail-hero img{display:block;width:100%;height:clamp(380px,72vh,760px);object-fit:cover;object-position:center 45%;
+    filter:brightness(.8) saturate(.94)}
+  .detail-hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(to top,rgba(9,10,9,.92) 0%,rgba(9,10,9,.4) 42%,rgba(9,10,9,0) 68%)}
+  .detail-hero-in{position:absolute;z-index:1;left:0;right:0;bottom:0;
+    max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px) clamp(36px,5vw,60px)}
+  .detail-hero .label{margin-top:0}
+  .detail-hero h1{margin-top:18px;text-shadow:0 2px 30px rgba(0,0,0,.45)}
+  .detail-hero .lead{margin-top:22px;color:#d8d3c8;max-width:640px}
+  .detail .wide-figure{margin-top:clamp(56px,8vw,88px);margin-left:calc(50% - 50vw)}
+  .detail .wide-figure figcaption{max-width:1240px;margin:14px auto 0;padding:0 clamp(20px,5vw,56px)}
+  .detail .shots{grid-template-columns:7fr 5fr;align-items:start}
+  .detail .shots figure:last-child{margin-top:clamp(0px,6vw,88px)}
+
+  /* ---------- about: 画の帯 ---------- */
+  .about-band{margin-top:clamp(8px,2vw,24px)}
+
+  /* ---------- 規約: 見た目だけ新しい地に合わせる（本文は不変） ---------- */
+  .legal{max-width:880px}
+  .legal-meta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
+  .legal-body h2.legal-sec{letter-spacing:.1em}
+
+  /* ---------- 中間幅 761〜1200px ---------- */
+  @media (min-width:761px) and (max-width:1200px){
+    .top-hero-in{padding-right:96px}
+    .top-hero .lead{max-width:540px}
+    .spread{gap:40px}
+    .spread h3{font-size:clamp(28px,3.6vw,40px)}
+  }
+
+  /* ---------- スマホ幅 ---------- */
+  @media (max-width:760px){
+    .top-hero{min-height:min(84svh,720px)}
+    .top-hero .hero-img{filter:brightness(.64) saturate(.94)}
+    .top-hero .vertical{display:none}
+    .top-hero .subcopy{display:block}
+    .top-hero h1{font-size:clamp(40px,11.5vw,54px)}
+    .hero-actions{flex-direction:column;align-items:stretch}
+    .hero-actions .btn{justify-content:space-between}
+    .hero-meta{gap:6px 28px}
+    .spread,.spread.rev{grid-template-columns:1fr;gap:30px;padding:52px 0}
+    .spread.rev .spread-media{order:0}
+    .spread .desc{max-width:none}
+    .detail .shots{grid-template-columns:1fr}
+    .detail .shots figure:last-child{margin-top:0}
+    .detail-hero img{height:clamp(340px,58vh,520px)}
+    .band img{height:clamp(260px,44vh,420px)}
+    .top-intro-body{padding-right:0}
+  }
+
+  /* ============================================================
+     omochi bot 専用エリア（明るくポップ）
+     ============================================================ */
+  :root{
+  }
+
+
+  /* ---- omochi 共通レイアウト ---- */
+
+
+
+
+
+  /* ---- トップ: ヒーロー ---- */
+
+  /* ---- カード類 ---- */
+
+  /* ---- ステップ ---- */
+
+  /* ---- お金の流れ ---- */
+
+  /* ---- 表っぽいリスト（建物など） ---- */
+
+
+  /* ---- コマンド詳細 ---- */
+
+  /* ---- FAQ ---- */
+
+
+
+  @media (max-width:860px){
+  }
+
+
+  /* 静的サイト用: リンク化した要素の表示補正 */
+  .index a{display:block}
+  .mobile-nav a{display:block}
+  .appendix-links a{display:flex}
+  nav a{display:inline-flex;align-items:center}

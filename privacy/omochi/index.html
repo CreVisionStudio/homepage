@@ -1,51 +1,61 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>omochi bot プライバシーポリシー | CreVision</title>
 <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
 <header>
-  <div class="wrap header-in">
-    <a class="logo" href="../../" aria-label="CreVision トップへ">Cre<span class="v">V</span>ision</a>
-    <nav class="main"><a href="../../about/">CreVisionについて</a><a href="../../member/">メンバー</a><a href="../../product/">製品一覧</a><a href="../../contact/">お問い合わせ</a></nav>
-    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  <div class="header-in">
+    <a class="logo" href="../../" aria-label="CreVision トップへ">Cre<span>V</span>ision</a>
+    <nav aria-label="メインナビゲーション"><a href="../../about/">CreVisionについて</a><a href="../../member/">メンバー</a><a href="../../product/">製品一覧</a><a href="../../contact/">お問い合わせ</a></nav>
+    <button class="menu-btn" id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-in">
+      <div class="close-row">
+        <button class="menu-close" id="menu-close" aria-label="メニューを閉じる">×</button>
+      </div>
+      <div class="mobile-nav"><a href="../../about/">CreVisionについて<small>About</small></a><a href="../../member/">メンバー<small>Member</small></a><a href="../../product/">製品一覧<small>Product</small></a><a href="../../contact/">お問い合わせ<small>Contact</small></a></div>
+    </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <button class="close" type="button" aria-label="メニューを閉じる">×</button>
-  <nav><a href="../../about/">CreVisionについて<span class="en">About</span></a><a href="../../member/">メンバー<span class="en">Member</span></a><a href="../../product/">製品一覧<span class="en">Product</span></a><a href="../../contact/">お問い合わせ<span class="en">Contact</span></a></nav>
-</div>
 <main>
-  <div class="wrap">
-<div class="legal">
-<a class="back" href="../">← CreVision プライバシーポリシー（共通規程）に戻る</a>
-<p class="meta-line">別紙1　omochi bot（Discord bot）</p>
-<h1>omochi bot プライバシーポリシー</h1>
-<p class="legal-meta">制定日：2026年12月18日　最終改定日：2026年12月18日　運営者：CreVision（以下「当方」といいます）</p>
-<h3>1. 取得・保存する情報</h3>
-<p>omochi bot（以下「本bot」といいます）の利用にあたり、当方は以下の情報を取得し、当方のデータベースに保存します。</p>
-<ol><li>Discordアカウントに関する情報：ユーザーID、サーバー（ギルド）ID。ユーザー名は、サバイバルランキングおよび通報記録においてのみ保存します。</li><li>ゲームデータ：ゲーム内通貨の残高、預金・借入の状況（元本・利息・期限等）、累計獲得・支出額、保有株式（株数・平均取得価格）、株価・配当率、国家（サーバー）に関する情報（国家名、通貨名、人口、国庫残高、税率、建物レベル等）、ポーカーレーティング・対戦数、おみくじの結果（引いた日付・運勢）、サバイバルランキングの記録</li><li>メンバー関係の情報：どのユーザーがどの国家に所属するか、職業（任意）、参加・離脱・最終アクティブ日時</li><li>招待に関する情報：招待コード、発行者ID、招待コードの使用記録（招待者・使用者ID、ギルドID）</li><li>ログ：コマンド実行ログ（コマンド名、ユーザーID、ギルドID、成否、所要時間、エラー種別、日時。コマンドの引数の内容は保存しません）、資金移動ログ（ユーザーIDまたはギルドID、金額、理由コード、日時）</li><li>通報に関する情報：通報者および対象者のID・名前、通報内容の本文、対応状況。通報内容は、運営用Discordチャンネルにも投稿されます。</li><li>不正利用防止のための情報：ブラックリストへの登録状況（対象のユーザーまたはギルドのID、理由、登録者ID）</li><li>システム設定情報：コマンドのクールダウン時刻、時間帯ごとの最大オンライン人数（人数のみを記録し、誰がオンラインであったかは保存しません）等</li></ol>
-<h3>2. メッセージに関する情報の取扱い</h3>
-<ol><li>メッセージ報酬の付与判定のため、メッセージの投稿者、投稿先サーバー、投稿日時および文字数を利用します。</li><li>メッセージの本文は、文字数の判定および招待コードの照合のために一時的に参照するのみであり、当方のデータベース等に保存することはありません。ただし、利用者が通報機能（/report）により入力した文章は、前項第6号のとおり保存されます。</li></ol>
-<h3>3. 外部サービスへの送信</h3>
-<ol><li>本botは、Discord Inc.が提供するプラットフォーム上で動作します。Discordにおける利用者の情報の取扱いについては、同社のプライバシーポリシーおよび利用規約が適用されます。当方は、Discord社の情報の取扱いについて責任を負いません。</li><li>本botでエラーが発生した場合、障害対応のため、エラー名、エラーメッセージ、スタックトレース、発生状況および発生日時が、GitHub（GitHub, Inc.）上の当方のリポジトリにIssueとして自動的に送信・記録されることがあります。ユーザーID等を意図的に含める設計ではありませんが、エラーメッセージの内容がそのまま送信されます。</li><li>運用監視のため、本botのコンソールログがDiscordのwebhookを通じて当方の運営用チャンネルへ転送されることがあります。トークン等の秘匿値はマスクされますが、ログの文面にギルドID等が含まれる場合があります。</li></ol>
-<h3>4. 保存期間および削除</h3>
-<ol><li>株価履歴は、30日を経過したものから自動的に削除されます。その他のログおよびゲームデータについて、自動削除の仕組みはありません。</li><li>本botがサーバーから離脱し、または削除された場合、当該サーバーに関する国家データは削除されます。この場合、保有株式は現金化され、利用者の残高に反映されます。</li><li>利用者個人のデータの削除を希望する場合は、共通規程第7条の定めに従い、当方のDiscordサーバーを通じて請求してください。</li></ol>
-<a class="back" href="../">← CreVision プライバシーポリシー（共通規程）に戻る</a>
-</div>
-  </div>
+
+    <div class="legal">
+      <a class="back" href="../../privacy/"><span aria-hidden="true">←</span> CreVision プライバシーポリシー（共通規程）に戻る</a>
+      <p class="label legal-label">別紙1　omochi bot（Discord bot）</p>
+      <h1>omochi bot プライバシーポリシー</h1>
+      <p class="legal-meta"><span>制定日：2026年12月18日</span><span>最終改定日：2026年12月18日</span><span>運営者：CreVision（以下「当方」といいます）</span></p>
+      <div class="legal-body">
+          <h3 class="legal-article">1. 取得・保存する情報</h3>
+          <p>omochi bot（以下「本bot」といいます）の利用にあたり、当方は以下の情報を取得し、当方のデータベースに保存します。</p>
+          <ol><li>Discordアカウントに関する情報：ユーザーID、サーバー（ギルド）ID。ユーザー名は、サバイバルランキングおよび通報記録においてのみ保存します。</li><li>ゲームデータ：ゲーム内通貨の残高、預金・借入の状況（元本・利息・期限等）、累計獲得・支出額、保有株式（株数・平均取得価格）、株価・配当率、国家（サーバー）に関する情報（国家名、通貨名、人口、国庫残高、税率、建物レベル等）、ポーカーレーティング・対戦数、おみくじの結果（引いた日付・運勢）、サバイバルランキングの記録</li><li>メンバー関係の情報：どのユーザーがどの国家に所属するか、職業（任意）、参加・離脱・最終アクティブ日時</li><li>招待に関する情報：招待コード、発行者ID、招待コードの使用記録（招待者・使用者ID、ギルドID）</li><li>ログ：コマンド実行ログ（コマンド名、ユーザーID、ギルドID、成否、所要時間、エラー種別、日時。コマンドの引数の内容は保存しません）、資金移動ログ（ユーザーIDまたはギルドID、金額、理由コード、日時）</li><li>通報に関する情報：通報者および対象者のID・名前、通報内容の本文、対応状況。通報内容は、運営用Discordチャンネルにも投稿されます。</li><li>不正利用防止のための情報：ブラックリストへの登録状況（対象のユーザーまたはギルドのID、理由、登録者ID）</li><li>システム設定情報：コマンドのクールダウン時刻、時間帯ごとの最大オンライン人数（人数のみを記録し、誰がオンラインであったかは保存しません）等</li></ol>
+          <h3 class="legal-article">2. メッセージに関する情報の取扱い</h3>
+          <ol><li>メッセージ報酬の付与判定のため、メッセージの投稿者、投稿先サーバー、投稿日時および文字数を利用します。</li><li>メッセージの本文は、文字数の判定および招待コードの照合のために一時的に参照するのみであり、当方のデータベース等に保存することはありません。ただし、利用者が通報機能（/report）により入力した文章は、前項第6号のとおり保存されます。</li></ol>
+          <h3 class="legal-article">3. 外部サービスへの送信</h3>
+          <ol><li>本botは、Discord Inc.が提供するプラットフォーム上で動作します。Discordにおける利用者の情報の取扱いについては、同社のプライバシーポリシーおよび利用規約が適用されます。当方は、Discord社の情報の取扱いについて責任を負いません。</li><li>本botでエラーが発生した場合、障害対応のため、エラー名、エラーメッセージ、スタックトレース、発生状況および発生日時が、GitHub（GitHub, Inc.）上の当方のリポジトリにIssueとして自動的に送信・記録されることがあります。ユーザーID等を意図的に含める設計ではありませんが、エラーメッセージの内容がそのまま送信されます。</li><li>運用監視のため、本botのコンソールログがDiscordのwebhookを通じて当方の運営用チャンネルへ転送されることがあります。トークン等の秘匿値はマスクされますが、ログの文面にギルドID等が含まれる場合があります。</li></ol>
+          <h3 class="legal-article">4. 保存期間および削除</h3>
+          <ol><li>株価履歴は、30日を経過したものから自動的に削除されます。その他のログおよびゲームデータについて、自動削除の仕組みはありません。</li><li>本botがサーバーから離脱し、または削除された場合、当該サーバーに関する国家データは削除されます。この場合、保有株式は現金化され、利用者の残高に反映されます。</li><li>利用者個人のデータの削除を希望する場合は、共通規程第7条の定めに従い、当方のDiscordサーバーを通じて請求してください。</li></ol>
+      </div>
+      <div class="back-bottom">
+        <a class="back" href="../../privacy/"><span aria-hidden="true">←</span> CreVision プライバシーポリシー（共通規程）に戻る</a>
+      </div>
+    </div>
 </main>
 <footer>
-  <div class="wrap footer-in">
-    <a class="logo" href="../../">Cre<span class="v">V</span>ision</a>
-    <nav>
+  <div class="footer-in">
+    <span class="footer-logo">Cre<span>V</span>ision</span>
+    <div class="footer-links">
       <a href="../../privacy/">プライバシーポリシー</a>
       <a href="../../terms/">利用規約</a>
-    </nav>
-    <p class="copy">© 2026 CreVision. All rights reserved.</p>
+    </div>
+    <small>© 2026 CreVision. All rights reserved.</small>
   </div>
 </footer>
 <script src="../../main.js"></script>

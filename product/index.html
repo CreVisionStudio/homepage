@@ -1,57 +1,78 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>製品一覧 | CreVision</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <header>
-  <div class="wrap header-in">
-    <a class="logo" href="../" aria-label="CreVision トップへ">Cre<span class="v">V</span>ision</a>
-    <nav class="main"><a href="../about/">CreVisionについて</a><a href="../member/">メンバー</a><a href="../product/">製品一覧</a><a href="../contact/">お問い合わせ</a></nav>
-    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  <div class="header-in">
+    <a class="logo" href="../" aria-label="CreVision トップへ">Cre<span>V</span>ision</a>
+    <nav aria-label="メインナビゲーション"><a href="../about/">CreVisionについて</a><a href="../member/">メンバー</a><a href="../product/" aria-current="page">製品一覧</a><a href="../contact/">お問い合わせ</a></nav>
+    <button class="menu-btn" id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-in">
+      <div class="close-row">
+        <button class="menu-close" id="menu-close" aria-label="メニューを閉じる">×</button>
+      </div>
+      <div class="mobile-nav"><a href="../about/">CreVisionについて<small>About</small></a><a href="../member/">メンバー<small>Member</small></a><a href="../product/">製品一覧<small>Product</small></a><a href="../contact/">お問い合わせ<small>Contact</small></a></div>
+    </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <button class="close" type="button" aria-label="メニューを閉じる">×</button>
-  <nav><a href="../about/">CreVisionについて<span class="en">About</span></a><a href="../member/">メンバー<span class="en">Member</span></a><a href="../product/">製品一覧<span class="en">Product</span></a><a href="../contact/">お問い合わせ<span class="en">Contact</span></a></nav>
-</div>
 <main>
-  <div class="wrap">
-<div class="label">Product</div>
-<h1>製品一覧</h1>
-<div class="rows">
-  <a class="row product-row" href="omochi/">
-    <span class="num">01</span>
-    <div class="body">
-      <span class="ttl">omochi bot</span><span class="status">稼働中</span>
-      <p class="cat">Discord bot</p>
-      <p>サーバーに「喋る理由」と「戻ってくる理由」を作るDiscord bot。経済システムや株価、おみくじ、テキサスホールデムなど、毎日触りたくなる仕掛けを入れています。</p>
-      <span class="more">紹介ページを見る →</span>
+
+    <div class="product-page">
+      <div class="spread-head">
+        <div>
+          <p class="label">Product</p>
+          <h1>製品一覧</h1>
+        </div>
+        <p class="note">稼働中のものと、開発中のもの</p>
+      </div>
+
+      <div class="spread">
+        <a class="spread-media square" aria-label="omochi bot の紹介ページへ" href="../product/omochi/">
+          <img src="../assets/omochi-icon.jpg" alt="omochi botのアイコン。ピンクの背景に、白いおもちのキャラクターが描かれている" width="1170" height="1170" loading="lazy">
+          <span class="cap">omochi bot</span>
+        </a>
+        <div>
+          <p><span class="no">01</span><span class="status">稼働中</span></p>
+          <h3>omochi bot</h3>
+          <p class="kind">Discord bot</p>
+          <p class="desc">サーバーに「喋る理由」と「戻ってくる理由」を作るDiscord bot。経済システムや株価、おみくじ、テキサスホールデムなど、毎日触りたくなる仕掛けを入れています。</p>
+          <a class="btn" href="../product/omochi/">紹介ページを見る<small>omochi bot</small></a>
+        </div>
+      </div>
+
+      <div class="spread rev">
+        <a class="spread-media" aria-label="遺跡探検トロッコ の紹介ページへ" href="../product/coaster/">
+          <img src="../assets/coaster-overview.jpg" alt="遺跡探検トロッコの園内全景。待ち列と乗り場、コースが見える" width="1280" height="720" loading="lazy">
+          <span class="cap">園内全景。待ち列と乗り場。開発中の画面です</span>
+        </a>
+        <div>
+          <p><span class="no">02</span><span class="status">開発中</span></p>
+          <h3>遺跡探検トロッコ</h3>
+          <p class="kind">ジェットコースター運営シミュレーター</p>
+          <p class="desc">古代遺跡を舞台にしたトロッコの運営シミュレーション。運行や安全確認を自分の手で行い、やがて自分でコースを作れるようになります。現在開発中です。</p>
+          <a class="btn" href="../product/coaster/">紹介ページを見る<small>Coaster</small></a>
+        </div>
+      </div>
     </div>
-  </a>
-  <a class="row product-row" href="coaster/">
-    <span class="num">02</span>
-    <div class="body">
-      <span class="ttl">遺跡探検トロッコ</span><span class="status">開発中</span>
-      <p class="cat">ジェットコースター運営シミュレーター</p>
-      <p>古代遺跡を舞台にしたトロッコの運営シミュレーション。運行や安全確認を自分の手で行い、やがて自分でコースを作れるようになります。現在開発中です。</p>
-      <span class="more">紹介ページを見る →</span>
-    </div>
-  </a>
-</div>
-  </div>
 </main>
 <footer>
-  <div class="wrap footer-in">
-    <a class="logo" href="../">Cre<span class="v">V</span>ision</a>
-    <nav>
+  <div class="footer-in">
+    <span class="footer-logo">Cre<span>V</span>ision</span>
+    <div class="footer-links">
       <a href="../privacy/">プライバシーポリシー</a>
       <a href="../terms/">利用規約</a>
-    </nav>
-    <p class="copy">© 2026 CreVision. All rights reserved.</p>
+    </div>
+    <small>© 2026 CreVision. All rights reserved.</small>
   </div>
 </footer>
 <script src="../main.js"></script>

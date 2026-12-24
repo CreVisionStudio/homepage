@@ -1,64 +1,125 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>遺跡探検トロッコ | CreVision</title>
 <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
 <header>
-  <div class="wrap header-in">
-    <a class="logo" href="../../" aria-label="CreVision トップへ">Cre<span class="v">V</span>ision</a>
-    <nav class="main"><a href="../../about/">CreVisionについて</a><a href="../../member/">メンバー</a><a href="../../product/">製品一覧</a><a href="../../contact/">お問い合わせ</a></nav>
-    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  <div class="header-in">
+    <a class="logo" href="../../" aria-label="CreVision トップへ">Cre<span>V</span>ision</a>
+    <nav aria-label="メインナビゲーション"><a href="../../about/">CreVisionについて</a><a href="../../member/">メンバー</a><a href="../../product/" aria-current="page">製品一覧</a><a href="../../contact/">お問い合わせ</a></nav>
+    <button class="menu-btn" id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-in">
+      <div class="close-row">
+        <button class="menu-close" id="menu-close" aria-label="メニューを閉じる">×</button>
+      </div>
+      <div class="mobile-nav"><a href="../../about/">CreVisionについて<small>About</small></a><a href="../../member/">メンバー<small>Member</small></a><a href="../../product/">製品一覧<small>Product</small></a><a href="../../contact/">お問い合わせ<small>Contact</small></a></div>
+    </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <button class="close" type="button" aria-label="メニューを閉じる">×</button>
-  <nav><a href="../../about/">CreVisionについて<span class="en">About</span></a><a href="../../member/">メンバー<span class="en">Member</span></a><a href="../../product/">製品一覧<span class="en">Product</span></a><a href="../../contact/">お問い合わせ<span class="en">Contact</span></a></nav>
-</div>
 <main>
-  <div class="wrap">
-<a class="back" href="../">← 製品一覧に戻る</a>
-<p class="meta-line">ジェットコースター運営シミュレーター ・ 開発中</p>
-<h1>遺跡探検トロッコ</h1>
-<p>古代遺跡を舞台にしたトロッコの運営シミュレーション。運行や安全確認を自分の手で行い、やがて自分でコースを作れるようになります。現在開発中です。</p>
-<figure>
-  <img src="../../assets/coaster-station.jpg" alt="遺跡探検トロッコの駅舎まわり。木造の乗り場と石畳、ヤシの木が見える開発中の画面">
-  <figcaption>駅舎まわり。開発中の画面です</figcaption>
-</figure>
-<h2>遊びの流れ</h2>
-<div class="rows values"><div class="row"><span class="num">01</span><div class="body"><p class="ttl">客を案内する</p><p>待ち列の客を号車へ案内します。</p></div></div><div class="row"><span class="num">02</span><div class="body"><p class="ttl">安全バーを確認する</p><p>客が降ろした安全バーを、自分の手で引っ張って確認します。</p></div></div><div class="row"><span class="num">03</span><div class="body"><p class="ttl">発車させる</p><p>準備ができたら発車。坂では自分の力で登る場面もあります。</p></div></div><div class="row"><span class="num">04</span><div class="body"><p class="ttl">アップグレードする</p><p>評判と資金を貯めて、設備やコースを良くしていきます。</p></div></div><div class="row"><span class="num">05</span><div class="body"><p class="ttl">自作コース</p><p>進むと、自分でコースを設計できるようになります。</p></div></div></div>
-<figure>
-  <video src="../../assets/coaster-movie.mp4" controls preload="metadata" aria-label="遺跡探検トロッコの紹介動画（28秒）">お使いのブラウザでは動画を再生できません。</video>
-  <figcaption>紹介動画（28秒）。開発中の画面です</figcaption>
-</figure>
-<p>朝から夕方へ太陽が動き、空の色が変わります。季節によっても園内の景色が変わります。</p>
-<figure>
-  <img src="../../assets/coaster-overview.jpg" alt="遺跡探検トロッコの園内全景。待ち列と乗り場、コースが見える">
-  <figcaption>園内全景。待ち列と乗り場</figcaption>
-</figure>
-<figure>
-  <img src="../../assets/coaster-winter.jpg" alt="雪の積もった冬の園内。駅舎まわりが白く染まっている">
-  <figcaption>冬の園内。季節で景色が変わります</figcaption>
-</figure>
-<p>開発状況　現在開発中です。</p>
-<div class="appendix-links">
-  <a href="../../privacy/coaster/">遺跡探検トロッコ プライバシーポリシー →</a>
-  <a href="../../terms/coaster/">遺跡探検トロッコ 利用規約 →</a>
-</div>
-<a class="back" href="../">← 製品一覧に戻る</a>
-  </div>
+
+    <div class="detail">
+      <a class="back" href="../../product/"><span aria-hidden="true">←</span> 製品一覧に戻る</a>
+      <div class="detail-hero bleed">
+        <img src="../../assets/coaster-station.jpg" alt="遺跡探検トロッコの駅舎まわり。木造の乗り場と石畳、ヤシの木が見える開発中の画面" width="1280" height="720">
+        <div class="detail-hero-in">
+          <p class="label">ジェットコースター運営シミュレーター ・ 開発中</p>
+          <h1>遺跡探検トロッコ</h1>
+          <p class="lead">古代遺跡を舞台にしたトロッコの運営シミュレーション。運行や安全確認を自分の手で行い、やがて自分でコースを作れるようになります。現在開発中です。</p>
+        </div>
+      </div>
+
+      <h2 class="sec">遊びの流れ</h2>
+      <div class="features">
+        <div class="feature">
+          <span class="no">01</span>
+          <h3>客を案内する</h3>
+          <div class="feature-body">
+            <p>待ち列の客を号車へ案内します。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="no">02</span>
+          <h3>安全バーを確認する</h3>
+          <div class="feature-body">
+            <p>客が降ろした安全バーを、自分の手で引っ張って確認します。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="no">03</span>
+          <h3>発車させる</h3>
+          <div class="feature-body">
+            <p>準備ができたら発車。坂では自分の力で登る場面もあります。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="no">04</span>
+          <h3>アップグレードする</h3>
+          <div class="feature-body">
+            <p>評判と資金を貯めて、設備やコースを良くしていきます。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="no">05</span>
+          <h3>自作コース</h3>
+          <div class="feature-body">
+            <p>進むと、自分でコースを設計できるようになります。</p>
+          </div>
+        </div>
+      </div>
+
+      <figure class="wide-figure bleed">
+        <video controls preload="metadata" poster="../../assets/coaster-overview.jpg" width="1280" height="720" aria-label="遺跡探検トロッコの紹介動画（28秒）">
+          <source src="../../assets/coaster-movie.mp4" type="video/mp4">
+          お使いのブラウザでは動画を再生できません。
+        </video>
+        <figcaption>紹介動画（28秒）。開発中の画面です</figcaption>
+      </figure>
+
+      <p class="note">朝から夕方へ太陽が動き、空の色が変わります。季節によっても園内の景色が変わります。</p>
+
+      <div class="shots" style="margin-top:clamp(44px,6vw,68px)">
+        <figure>
+          <img src="../../assets/coaster-overview.jpg" alt="遺跡探検トロッコの園内全景。待ち列と乗り場、コースが見える" width="1280" height="720" loading="lazy">
+          <figcaption>園内全景。待ち列と乗り場</figcaption>
+        </figure>
+        <figure>
+          <img src="../../assets/coaster-winter.jpg" alt="雪の積もった冬の園内。駅舎まわりが白く染まっている" width="1280" height="720" loading="lazy">
+          <figcaption>冬の園内。季節で景色が変わります</figcaption>
+        </figure>
+      </div>
+
+      <p class="status-line"><strong>開発状況</strong>現在開発中です。</p>
+
+      <div class="product-legal">
+        <div class="appendix-links">
+          <a href="../../privacy/coaster/"><span>遺跡探検トロッコ プライバシーポリシー</span><span class="arrow" aria-hidden="true">→</span></a>
+          <a href="../../terms/coaster/"><span>遺跡探検トロッコ 利用規約</span><span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="back-bottom">
+        <a class="back" href="../../product/"><span aria-hidden="true">←</span> 製品一覧に戻る</a>
+      </div>
+    </div>
 </main>
 <footer>
-  <div class="wrap footer-in">
-    <a class="logo" href="../../">Cre<span class="v">V</span>ision</a>
-    <nav>
+  <div class="footer-in">
+    <span class="footer-logo">Cre<span>V</span>ision</span>
+    <div class="footer-links">
       <a href="../../privacy/">プライバシーポリシー</a>
       <a href="../../terms/">利用規約</a>
-    </nav>
-    <p class="copy">© 2026 CreVision. All rights reserved.</p>
+    </div>
+    <small>© 2026 CreVision. All rights reserved.</small>
   </div>
 </footer>
 <script src="../../main.js"></script>

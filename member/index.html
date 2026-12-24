@@ -1,36 +1,46 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>メンバー | CreVision</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <header>
-  <div class="wrap header-in">
-    <a class="logo" href="../" aria-label="CreVision トップへ">Cre<span class="v">V</span>ision</a>
-    <nav class="main"><a href="../about/">CreVisionについて</a><a href="../member/">メンバー</a><a href="../product/">製品一覧</a><a href="../contact/">お問い合わせ</a></nav>
-    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  <div class="header-in">
+    <a class="logo" href="../" aria-label="CreVision トップへ">Cre<span>V</span>ision</a>
+    <nav aria-label="メインナビゲーション"><a href="../about/">CreVisionについて</a><a href="../member/" aria-current="page">メンバー</a><a href="../product/">製品一覧</a><a href="../contact/">お問い合わせ</a></nav>
+    <button class="menu-btn" id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-in">
+      <div class="close-row">
+        <button class="menu-close" id="menu-close" aria-label="メニューを閉じる">×</button>
+      </div>
+      <div class="mobile-nav"><a href="../about/">CreVisionについて<small>About</small></a><a href="../member/">メンバー<small>Member</small></a><a href="../product/">製品一覧<small>Product</small></a><a href="../contact/">お問い合わせ<small>Contact</small></a></div>
+    </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <button class="close" type="button" aria-label="メニューを閉じる">×</button>
-  <nav><a href="../about/">CreVisionについて<span class="en">About</span></a><a href="../member/">メンバー<span class="en">Member</span></a><a href="../product/">製品一覧<span class="en">Product</span></a><a href="../contact/">お問い合わせ<span class="en">Contact</span></a></nav>
-</div>
 <main>
-  <div class="wrap">
-<div class="label">Member</div><h1>メンバー</h1><p>準備中です。</p>
-  </div>
+
+    <div class="stub">
+      <p class="label">Member</p>
+      <h1>メンバー</h1>
+      <p>準備中です。</p>
+    </div>
 </main>
 <footer>
-  <div class="wrap footer-in">
-    <a class="logo" href="../">Cre<span class="v">V</span>ision</a>
-    <nav>
+  <div class="footer-in">
+    <span class="footer-logo">Cre<span>V</span>ision</span>
+    <div class="footer-links">
       <a href="../privacy/">プライバシーポリシー</a>
       <a href="../terms/">利用規約</a>
-    </nav>
-    <p class="copy">© 2026 CreVision. All rights reserved.</p>
+    </div>
+    <small>© 2026 CreVision. All rights reserved.</small>
   </div>
 </footer>
 <script src="../main.js"></script>

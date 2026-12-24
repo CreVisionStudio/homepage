@@ -1,42 +1,167 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>CreVision</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <div class="wrap header-in">
-    <a class="logo" href="./" aria-label="CreVision トップへ">Cre<span class="v">V</span>ision</a>
-    <nav class="main"><a href="about/">CreVisionについて</a><a href="member/">メンバー</a><a href="product/">製品一覧</a><a href="contact/">お問い合わせ</a></nav>
-    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  <div class="header-in">
+    <a class="logo" href="./" aria-label="CreVision トップへ">Cre<span>V</span>ision</a>
+    <nav aria-label="メインナビゲーション"><a href="about/">CreVisionについて</a><a href="member/">メンバー</a><a href="product/">製品一覧</a><a href="contact/">お問い合わせ</a></nav>
+    <button class="menu-btn" id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-in">
+      <div class="close-row">
+        <button class="menu-close" id="menu-close" aria-label="メニューを閉じる">×</button>
+      </div>
+      <div class="mobile-nav"><a href="about/">CreVisionについて<small>About</small></a><a href="member/">メンバー<small>Member</small></a><a href="product/">製品一覧<small>Product</small></a><a href="contact/">お問い合わせ<small>Contact</small></a></div>
+    </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <button class="close" type="button" aria-label="メニューを閉じる">×</button>
-  <nav><a href="about/">CreVisionについて<span class="en">About</span></a><a href="member/">メンバー<span class="en">Member</span></a><a href="product/">製品一覧<span class="en">Product</span></a><a href="contact/">お問い合わせ<span class="en">Contact</span></a></nav>
-</div>
 <main>
-  <div class="wrap">
-<section class="hero">
-  <p class="vertical">コードを書く前に、未来を想像する。</p>
-  <p class="sub">コードを書く前に、未来を想像する。</p>
-  <h1>人の想像力を<br>　社会の歯車に</h1>
-  <p class="lead">私たちが信じているのは、システム開発の本質が技術だけではないということ。エンジニア、デザイナー、ディレクター。チーム一人ひとりの想像力が重なり合うことで、社会を前へ進める仕組みが生まれると考えています。</p>
-  <p style="margin-top:40px"><a class="btn" href="about/">私たちの考え方<span class="en">Philosophy</span></a></p>
-</section><div class="rows"><a class="row" href="about/"><span class="num">01</span><span class="ttl">CreVisionについて</span><span class="en">About</span><span class="arrow">→</span></a><a class="row" href="member/"><span class="num">02</span><span class="ttl">メンバー</span><span class="en">Member</span><span class="arrow">→</span></a><a class="row" href="product/"><span class="num">03</span><span class="ttl">製品一覧</span><span class="en">Product</span><span class="arrow">→</span></a><a class="row" href="contact/"><span class="num">04</span><span class="ttl">お問い合わせ</span><span class="en">Contact</span><span class="arrow">→</span></a></div>
-  </div>
+
+    <div class="top-hero bleed">
+      <img class="hero-img" src="assets/coaster-station.jpg" alt="遺跡探検トロッコの駅舎まわり。木造の乗り場と石畳、ヤシの木が見える開発中の画面" width="1280" height="720">
+      <p class="vertical">コードを書く前に、未来を想像する。</p>
+      <div class="top-hero-in">
+        <p class="subcopy">コードを書く前に、未来を想像する。</p>
+        <h1>人の想像力を<br><span class="indent">社会の歯車に</span></h1>
+        <p class="lead">私たちが信じているのは、システム開発の本質が技術だけではないということ。エンジニア、デザイナー、ディレクター。チーム一人ひとりの想像力が重なり合うことで、社会を前へ進める仕組みが生まれると考えています。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#top-products">製品を見る<small>Product</small></a>
+          <a class="btn" href="about/">私たちの考え方<small>Philosophy</small></a>
+        </div>
+        <div class="hero-meta">
+          <a href="product/omochi/"><span class="st">稼働中</span><span class="nm">omochi bot</span><span>Discord bot</span></a>
+          <a href="product/coaster/"><span class="st">開発中</span><span class="nm">遺跡探検トロッコ</span><span>ジェットコースター運営シミュレーター</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="top-intro reveal">
+      <p class="label">Vision</p>
+      <p class="quote">想像力が、<br><span class="indent">価値をつくる。</span></p>
+      <div class="top-intro-body">
+        <p>システムを使う人は何を求めているのか。何の機能があると使いやすいか。AIでは考えられない細部まで詰め込みます。</p>
+        <p>Discordのサーバーをひとつの国にするbotと、遺跡を舞台にしたトロッコの運営シミュレーション。形は違っても、どちらも「人が戻ってきたくなる仕組み」を想像するところから始まっています。</p>
+      </div>
+    </div>
+
+    <div id="top-products">
+      <div class="spread-head">
+        <div>
+          <p class="label">Product</p>
+          <h2>製品</h2>
+        </div>
+        <p class="note">稼働中のものと、開発中のもの</p>
+      </div>
+
+      <div class="spread">
+        <a class="spread-media square" aria-label="omochi bot の紹介ページへ" href="product/omochi/">
+          <img src="assets/omochi-icon.jpg" alt="omochi botのアイコン。ピンクの背景に、白いおもちのキャラクターが描かれている" width="1170" height="1170" loading="lazy">
+          <span class="cap">omochi bot</span>
+        </a>
+        <div>
+          <p><span class="no">01</span><span class="status">稼働中</span></p>
+          <h3>omochi bot</h3>
+          <p class="kind">Discord bot</p>
+          <p class="desc">サーバーに「喋る理由」と「戻ってくる理由」を作るDiscord bot。経済システムや株価、おみくじ、テキサスホールデムなど、毎日触りたくなる仕掛けを入れています。</p>
+          <a class="btn" href="product/omochi/">紹介ページを見る<small>omochi bot</small></a>
+        </div>
+      </div>
+
+      <div class="spread rev">
+        <div class="spread-media">
+          <video data-autoplay muted loop playsinline preload="metadata" poster="assets/coaster-overview.jpg" width="1280" height="720" aria-label="遺跡探検トロッコの紹介動画（28秒、音声なしで自動再生）">
+            <source src="assets/coaster-movie.mp4" type="video/mp4">
+          </video>
+          <span class="cap">紹介動画。開発中の画面です</span>
+        </div>
+        <div>
+          <p><span class="no">02</span><span class="status">開発中</span></p>
+          <h3>遺跡探検トロッコ</h3>
+          <p class="kind">ジェットコースター運営シミュレーター</p>
+          <p class="desc">古代遺跡を舞台にしたトロッコの運営シミュレーション。運行や安全確認を自分の手で行い、やがて自分でコースを作れるようになります。現在開発中です。</p>
+          <a class="btn" href="product/coaster/">紹介ページを見る<small>Coaster</small></a>
+        </div>
+      </div>
+    </div>
+
+    <figure class="band bleed reveal">
+      <img src="assets/coaster-winter.jpg" alt="雪の積もった冬の園内。駅舎まわりが白く染まっている" width="1280" height="720" loading="lazy">
+      <figcaption><span class="in">遺跡探検トロッコ、冬の園内。朝から夕方へ太陽が動き、季節によっても景色が変わります</span></figcaption>
+    </figure>
+
+    <div class="top-values reveal">
+      <p class="label">Values</p>
+      <div class="values">
+        <div class="value">
+          <span class="no">01</span>
+          <h3>想像する</h3>
+          <p>ユーザーや現場、そして社会の視点に立ち、目の前の要件だけでなく本質的な課題を見つめます。</p>
+        </div>
+        <div class="value">
+          <span class="no">02</span>
+          <h3>対話する</h3>
+          <p>一人では見えない未来があります。異なる専門性や価値観を持った仲間との対話が、より良い答えを導きます。</p>
+        </div>
+        <div class="value">
+          <span class="no">03</span>
+          <h3>形にする</h3>
+          <p>想像した未来を、技術によって現実へ変える。社会で機能する価値として実装することが私たちの使命です。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="index">
+      <a href="about/">
+        <span class="no">01</span>
+        <span class="ttl">CreVisionについて</span>
+        <span class="en">About</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a href="member/">
+        <span class="no">02</span>
+        <span class="ttl">メンバー</span>
+        <span class="en">Member</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a href="product/">
+        <span class="no">03</span>
+        <span class="ttl">製品一覧</span>
+        <span class="en">Product</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a href="contact/">
+        <span class="no">04</span>
+        <span class="ttl">お問い合わせ</span>
+        <span class="en">Contact</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <div class="contact-band">
+      <p class="label">Contact</p>
+      <h2>お問い合わせ</h2>
+      <p>お問い合わせは、Discordサーバーからお願いします。参加後、サーバー内で声をかけてください。</p>
+      <a class="btn" href="https://discord.gg/45zxpcGfJn" target="_blank" rel="noopener">Discordサーバーに参加する<small>Join</small></a>
+    </div>
 </main>
 <footer>
-  <div class="wrap footer-in">
-    <a class="logo" href="./">Cre<span class="v">V</span>ision</a>
-    <nav>
+  <div class="footer-in">
+    <span class="footer-logo">Cre<span>V</span>ision</span>
+    <div class="footer-links">
       <a href="privacy/">プライバシーポリシー</a>
       <a href="terms/">利用規約</a>
-    </nav>
-    <p class="copy">© 2026 CreVision. All rights reserved.</p>
+    </div>
+    <small>© 2026 CreVision. All rights reserved.</small>
   </div>
 </footer>
 <script src="main.js"></script>

@@ -1,46 +1,56 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>遺跡探検トロッコ 利用規約 | CreVision</title>
 <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
 <header>
-  <div class="wrap header-in">
-    <a class="logo" href="../../" aria-label="CreVision トップへ">Cre<span class="v">V</span>ision</a>
-    <nav class="main"><a href="../../about/">CreVisionについて</a><a href="../../member/">メンバー</a><a href="../../product/">製品一覧</a><a href="../../contact/">お問い合わせ</a></nav>
-    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  <div class="header-in">
+    <a class="logo" href="../../" aria-label="CreVision トップへ">Cre<span>V</span>ision</a>
+    <nav aria-label="メインナビゲーション"><a href="../../about/">CreVisionについて</a><a href="../../member/">メンバー</a><a href="../../product/">製品一覧</a><a href="../../contact/">お問い合わせ</a></nav>
+    <button class="menu-btn" id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-in">
+      <div class="close-row">
+        <button class="menu-close" id="menu-close" aria-label="メニューを閉じる">×</button>
+      </div>
+      <div class="mobile-nav"><a href="../../about/">CreVisionについて<small>About</small></a><a href="../../member/">メンバー<small>Member</small></a><a href="../../product/">製品一覧<small>Product</small></a><a href="../../contact/">お問い合わせ<small>Contact</small></a></div>
+    </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <button class="close" type="button" aria-label="メニューを閉じる">×</button>
-  <nav><a href="../../about/">CreVisionについて<span class="en">About</span></a><a href="../../member/">メンバー<span class="en">Member</span></a><a href="../../product/">製品一覧<span class="en">Product</span></a><a href="../../contact/">お問い合わせ<span class="en">Contact</span></a></nav>
-</div>
 <main>
-  <div class="wrap">
-<div class="legal">
-<a class="back" href="../">← CreVision 利用規約（共通規程）に戻る</a>
-<p class="meta-line">別紙2　遺跡探検トロッコ（ジェットコースター運営シミュレーター）</p>
-<h1>遺跡探検トロッコ 利用規約</h1>
-<p class="legal-meta">制定日：2026年12月18日　最終改定日：2026年12月18日　運営者：CreVision（以下「当方」といいます）</p>
-<h3>1. 開発中の製品であること</h3>
-<p>遺跡探検トロッコ（以下「本ゲーム」といいます）は開発中の製品であり、その内容、発売時期、対応機種、価格等は未定です。本サイトに掲載する画像・動画は開発中の画面であり、完成版とは異なる場合があります。</p>
-<h3>2. 将来の定め</h3>
-<p>本ゲームの発売その他の提供開始にあたり、当方は、必要に応じて本別紙を改定し、または本ゲームに関する個別の利用条件を定めることがあります。</p>
-<a class="back" href="../">← CreVision 利用規約（共通規程）に戻る</a>
-</div>
-  </div>
+
+    <div class="legal">
+      <a class="back" href="../../terms/"><span aria-hidden="true">←</span> CreVision 利用規約（共通規程）に戻る</a>
+      <p class="label legal-label">別紙2　遺跡探検トロッコ（ジェットコースター運営シミュレーター）</p>
+      <h1>遺跡探検トロッコ 利用規約</h1>
+      <p class="legal-meta"><span>制定日：2026年12月18日</span><span>最終改定日：2026年12月18日</span><span>運営者：CreVision（以下「当方」といいます）</span></p>
+      <div class="legal-body">
+          <h3 class="legal-article">1. 開発中の製品であること</h3>
+          <p>遺跡探検トロッコ（以下「本ゲーム」といいます）は開発中の製品であり、その内容、発売時期、対応機種、価格等は未定です。本サイトに掲載する画像・動画は開発中の画面であり、完成版とは異なる場合があります。</p>
+          <h3 class="legal-article">2. 将来の定め</h3>
+          <p>本ゲームの発売その他の提供開始にあたり、当方は、必要に応じて本別紙を改定し、または本ゲームに関する個別の利用条件を定めることがあります。</p>
+      </div>
+      <div class="back-bottom">
+        <a class="back" href="../../terms/"><span aria-hidden="true">←</span> CreVision 利用規約（共通規程）に戻る</a>
+      </div>
+    </div>
 </main>
 <footer>
-  <div class="wrap footer-in">
-    <a class="logo" href="../../">Cre<span class="v">V</span>ision</a>
-    <nav>
+  <div class="footer-in">
+    <span class="footer-logo">Cre<span>V</span>ision</span>
+    <div class="footer-links">
       <a href="../../privacy/">プライバシーポリシー</a>
       <a href="../../terms/">利用規約</a>
-    </nav>
-    <p class="copy">© 2026 CreVision. All rights reserved.</p>
+    </div>
+    <small>© 2026 CreVision. All rights reserved.</small>
   </div>
 </footer>
 <script src="../../main.js"></script>

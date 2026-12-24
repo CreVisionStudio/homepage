@@ -1,61 +1,98 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>CreVisionについて | CreVision</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <header>
-  <div class="wrap header-in">
-    <a class="logo" href="../" aria-label="CreVision トップへ">Cre<span class="v">V</span>ision</a>
-    <nav class="main"><a href="../about/">CreVisionについて</a><a href="../member/">メンバー</a><a href="../product/">製品一覧</a><a href="../contact/">お問い合わせ</a></nav>
-    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  <div class="header-in">
+    <a class="logo" href="../" aria-label="CreVision トップへ">Cre<span>V</span>ision</a>
+    <nav aria-label="メインナビゲーション"><a href="../about/" aria-current="page">CreVisionについて</a><a href="../member/">メンバー</a><a href="../product/">製品一覧</a><a href="../contact/">お問い合わせ</a></nav>
+    <button class="menu-btn" id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-in">
+      <div class="close-row">
+        <button class="menu-close" id="menu-close" aria-label="メニューを閉じる">×</button>
+      </div>
+      <div class="mobile-nav"><a href="../about/">CreVisionについて<small>About</small></a><a href="../member/">メンバー<small>Member</small></a><a href="../product/">製品一覧<small>Product</small></a><a href="../contact/">お問い合わせ<small>Contact</small></a></div>
+    </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <button class="close" type="button" aria-label="メニューを閉じる">×</button>
-  <nav><a href="../about/">CreVisionについて<span class="en">About</span></a><a href="../member/">メンバー<span class="en">Member</span></a><a href="../product/">製品一覧<span class="en">Product</span></a><a href="../contact/">お問い合わせ<span class="en">Contact</span></a></nav>
-</div>
 <main>
-  <div class="wrap">
-<section class="hero">
-  <p class="vertical">コードを書く前に、未来を想像する。</p>
-  <p class="sub">コードを書く前に、未来を想像する。</p>
-  <h1>人の想像力を<br>　社会の歯車に</h1>
-  <p class="lead">私たちが信じているのは、システム開発の本質が技術だけではないということ。エンジニア、デザイナー、ディレクター。チーム一人ひとりの想像力が重なり合うことで、社会を前へ進める仕組みが生まれると考えています。</p>
-  <p style="margin-top:40px"><a class="btn" href="#philosophy">私たちの考え方<span class="en">Philosophy</span></a></p>
-</section>
-<section>
-  <div class="label">Vision</div>
-  <h2>想像力が価値をつくる</h2>
-  <p>システムを使う人は何を求めているのか。何の機能があると使いやすいか。AIでは考えられない細部まで詰め込みます。</p>
-</section>
-<section>
-  <div class="label">Values</div>
-  <div class="rows values">
-    <div class="row"><span class="num">01</span><div class="body"><p class="ttl">想像する</p><p>ユーザーや現場、そして社会の視点に立ち、目の前の要件だけでなく本質的な課題を見つめます。</p></div></div>
-    <div class="row"><span class="num">02</span><div class="body"><p class="ttl">対話する</p><p>一人では見えない未来があります。異なる専門性や価値観を持った仲間との対話が、より良い答えを導きます。</p></div></div>
-    <div class="row"><span class="num">03</span><div class="body"><p class="ttl">形にする</p><p>想像した未来を、技術によって現実へ変える。社会で機能する価値として実装することが私たちの使命です。</p></div></div>
-  </div>
-</section>
-<section id="philosophy">
-  <div class="label">Our Philosophy</div>
-  <h2>技術が社会を動かすのではない。<br>　その技術を生み出す 人の想像力が社会を動かす。</h2>
-  <p>一人の想像力には限界があります。しかしチームの想像力は、未来を変える大きな力になります。</p>
-  <p>私たちは技術の会社である前に、想像力の会社でありたい。チーム一人ひとりの発想を結びつけ、社会を前へ進める仕組みへと変えていきます。</p>
-</section>
-  </div>
+
+    <div class="hero">
+      <p class="vertical">コードを書く前に、未来を想像する。</p>
+      <p class="subcopy">コードを書く前に、未来を想像する。</p>
+      <h1>人の想像力を<br><span class="indent">社会の歯車に</span></h1>
+      <div class="hero-body">
+        <p>私たちが信じているのは、システム開発の本質が技術だけではないということ。エンジニア、デザイナー、ディレクター。チーム一人ひとりの想像力が重なり合うことで、社会を前へ進める仕組みが生まれると考えています。</p>
+        <a class="btn" href="#philosophy">私たちの考え方<small>Philosophy</small></a>
+      </div>
+    </div>
+
+    <figure class="band bleed about-band reveal">
+      <img src="../assets/coaster-overview.jpg" alt="遺跡探検トロッコの園内全景。待ち列と乗り場、コースが見える" width="1280" height="720" loading="lazy">
+      <figcaption><span class="in">遺跡探検トロッコ、園内全景。開発中の画面です</span></figcaption>
+    </figure>
+
+    <section class="block">
+      <div class="block-head">
+        <p class="label">Vision</p>
+        <div>
+          <h2>想像力が価値をつくる</h2>
+          <p class="lead">システムを使う人は何を求めているのか。何の機能があると使いやすいか。AIでは考えられない細部まで詰め込みます。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <p class="label">Values</p>
+        <div></div>
+      </div>
+      <div class="values">
+        <div class="value">
+          <span class="no">01</span>
+          <h3>想像する</h3>
+          <p>ユーザーや現場、そして社会の視点に立ち、目の前の要件だけでなく本質的な課題を見つめます。</p>
+        </div>
+        <div class="value">
+          <span class="no">02</span>
+          <h3>対話する</h3>
+          <p>一人では見えない未来があります。異なる専門性や価値観を持った仲間との対話が、より良い答えを導きます。</p>
+        </div>
+        <div class="value">
+          <span class="no">03</span>
+          <h3>形にする</h3>
+          <p>想像した未来を、技術によって現実へ変える。社会で機能する価値として実装することが私たちの使命です。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="philosophy">
+      <p class="label" style="margin-bottom:44px">Our Philosophy</p>
+      <p class="quote">技術が社会を動かすのではない。<br><span class="indent">その技術を生み出す 人の想像力が社会を動かす。</span></p>
+      <div class="philosophy-body">
+        <p>一人の想像力には限界があります。しかしチームの想像力は、未来を変える大きな力になります。</p>
+        <p>私たちは技術の会社である前に、想像力の会社でありたい。チーム一人ひとりの発想を結びつけ、社会を前へ進める仕組みへと変えていきます。</p>
+      </div>
+    </section>
 </main>
 <footer>
-  <div class="wrap footer-in">
-    <a class="logo" href="../">Cre<span class="v">V</span>ision</a>
-    <nav>
+  <div class="footer-in">
+    <span class="footer-logo">Cre<span>V</span>ision</span>
+    <div class="footer-links">
       <a href="../privacy/">プライバシーポリシー</a>
       <a href="../terms/">利用規約</a>
-    </nav>
-    <p class="copy">© 2026 CreVision. All rights reserved.</p>
+    </div>
+    <small>© 2026 CreVision. All rights reserved.</small>
   </div>
 </footer>
 <script src="../main.js"></script>
